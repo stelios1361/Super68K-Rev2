@@ -2,7 +2,6 @@
 
 ### The art of 16-bit computing
 
-*From “READY — Command:” to a Linux workstation serving its own website.*
 
 ![Super68K Rev2 motherboard render](Docs/Images/motherboard-render.png)
 
@@ -64,11 +63,13 @@ The emulated machine can even serve its own website. Mission Control displays li
 
 ## Acknowledgements, credits and inspirations
 
-Super68K is a personal project, but it is not a project built in isolation. I owe a huge debt of gratitude to the engineers, hobbyists, software developers and archivists who have spent years designing computers, publishing schematics, maintaining software, documenting mistakes and sharing what they have learned.
+Super68K is an independent personal project. I owe a huge debt of gratitude to the engineers, hobbyists, software developers and archivists who have spent years designing computers, publishing schematics, maintaining software, documenting mistakes and sharing what they have learned.
+
+The individuals and projects acknowledged below are credited for their publicly available work, technical documentation, software and contributions to the homebrew computing community. These acknowledgements do not imply personal collaboration, affiliation, sponsorship or endorsement.
 
 The willingness of the retrocomputing community to share knowledge is one of the reasons a project like this is possible. Please visit the original projects below, read their development logs and give their creators the recognition they deserve.
 
-### Special thanks — foundations of Super68K
+### Direct technical references and software foundations
 
 | Project / creator | Contribution to Super68K |
 | --- | --- |
@@ -80,7 +81,7 @@ The willingness of the retrocomputing community to share knowledge is one of the
 | **[The Linux kernel](https://www.kernel.org/) — Linus Torvalds and the Linux community** | The operating system running in the virtual machine, with particular thanks to the m68k and no-MMU Linux developers who continue to make systems like this possible. |
 | **[BusyBox](https://busybox.net/) — BusyBox contributors** | The compact shell and userspace utilities used by the Super68K Linux environment. |
 
-A particularly big thank-you to Stephen, the Mackerel developers, Hayden and Karl. Their work forms a very real part of this project's story, from the motherboard and the first monitor prompt to running Linux and serving a website from a virtual 68000 computer.
+A particularly big thank-you to the creators and contributors behind Y Ddraig, Mackerel, 68k-Monitor and Musashi for making their work publicly available. Their designs and software have helped shape Super68K, from the motherboard and the first monitor prompt to running Linux and serving a website from a virtual 68000 computer.
 
 ### Development tools and supporting software
 
