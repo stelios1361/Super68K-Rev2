@@ -62,4 +62,4 @@ These acknowledgements recognize publicly available work, not personal collabora
 
 **Designed and developed by Stelios Nikolopoulos.**
 
-This repository is a project showcase and development log; the complete development environment is maintained locally.
+This repository serves as a project showcase and development log. The complete development environment is currently maintained locally and will be made publicly available once the physical hardware has been built, tested, and verified to be fully functional.
