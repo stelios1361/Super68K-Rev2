@@ -1,0 +1,12 @@
+# Public showcase only: everything else stays on the local machine.
+/*
+!/.gitignore
+!/README.md
+!/Docs/
+/Docs/*
+!/Docs/Images/
+/Docs/Images/*
+!/Docs/Images/motherboard-render.png
+!/Docs/Images/motherboard-layout.png
+!/Docs/Images/expansion-workbench.png
+!/Docs/Images/mission-control-workbench.png
