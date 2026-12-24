@@ -2,6 +2,8 @@
 /*
 !/.gitignore
 !/README.md
+
+# Public documentation and images
 !/Docs/
 /Docs/*
 !/Docs/Images/
@@ -10,3 +12,9 @@
 !/Docs/Images/motherboard-layout.png
 !/Docs/Images/expansion-workbench.png
 !/Docs/Images/mission-control-workbench.png
+
+# Public PCB and schematic review material
+!/Docs/PCB_Review/
+/Docs/PCB_Review/*
+!/Docs/PCB_Review/*.png
+!/Docs/PCB_Review/*.pdf

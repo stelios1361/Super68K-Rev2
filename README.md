@@ -8,7 +8,7 @@
 
 Super68K Rev2 is my personal homebrew computer project built around the Motorola MC68000. The goal is to create a complete 16-bit computer, from the motherboard and custom chipset to firmware, expansion cards and operating systems.
 
-**Current status:** PCB routing in progress. Software runs in a custom emulator, with video experiments tested on real FPGA hardware. The Rev2 motherboard has not yet been manufactured.
+**Current status:** Motherboard design and PCB routing completed on 24 December 2026. Final sanity checks and PCB review are underway before fabrication. Software runs in a custom emulator, with video experiments tested on real FPGA hardware.
 
 ## Hardware
 
@@ -23,8 +23,11 @@ Super68K Rev2 is my personal homebrew computer project built around the Motorola
 | Expansion | Four 96-pin slots, Super68K Expansion Standard (SES) |
 | Diagnostics | POST display, status LEDs, buzzer and ABORT button |
 | Power | ATX |
+| PCB | Four layers, 1 oz outer copper, 0.5 oz inner copper |
 
-![Motherboard PCB layout in progress](Docs/Images/motherboard-layout.png)
+![Completed motherboard PCB routing](Docs/Images/motherboard_full_routed.png)
+
+[View schematics, PCB layers and 3D renders](Docs/PCB_Review).
 
 ## What's working
 
@@ -42,15 +45,25 @@ The emulated Super68K can even serve its own website. Mission Control displays l
 
 ![Super68K Mission Control](Docs/Images/mission-control-workbench.png)
 
+## Project Timeline
+
+- **4–5 December 2026:** Project started.
+- **24 December 2026:** Motherboard design and PCB routing completed.
+- **Current stage:** Final sanity checks and PCB review.
+- **Next stage:** PCB fabrication and assembly.
+
 ## Roadmap
 
-- [ ] Complete PCB routing, electrical checks and fabrication.
-- [ ] Bring up the physical motherboard and peripherals.
-- [ ] Boot the monitor, CP/M-68K and Linux on real hardware.
+- [x] Motherboard schematic design and PCB routing.
+- [ ] Final design review, PCB fabrication and assembly.
+- [ ] Physical motherboard bring-up and hardware testing.
+- [ ] Boot the ROM monitor, CP/M-68K and Linux on real hardware.
 - [ ] Develop dedicated FPGA graphics and Ethernet expansion cards.
-- [ ] Explore EmuTOS, MINIX and eventually a custom operating system.
+- [ ] Develop audio and DMA expansion cards.
+- [ ] Explore EmuTOS and MINIX.
+- [ ] Develop a custom operating system.
 
-## Credits & inspiration
+## Credits & Inspiration
 
 Super68K owes a great deal to the homebrew computing and open-source communities. Special thanks to the creators of [Y Ddraig](https://ddraig68k.com/) for the hardware references and inspiration, [Mackerel-68k / Mackerel Linux](https://github.com/crmaykish/mackerel-linux) for the foundation of the Linux port, [ChartreuseK's 68k-Monitor](https://github.com/ChartreuseK/68k-Monitor) for the original monitor, and [Karl Stenerud's Musashi](https://github.com/kstenerud/Musashi) for the CPU emulation core.
 
