@@ -25,7 +25,7 @@ Super68K Rev2 is my personal homebrew computer project built around the Motorola
 | Power | ATX |
 | PCB | Four layers, 1 oz outer copper, 0.5 oz inner copper |
 
-![Completed motherboard PCB routing](Docs/Images/motherboard_full_routed.png)
+[Completed motherboard PCB routing](Docs/Images/motherboard_full_routed.png)
 
 [View schematics, PCB layers and 3D renders](Docs/PCB_Review).
 
