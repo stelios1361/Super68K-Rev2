@@ -2,8 +2,6 @@
 
 ### The Art of 16-bit Computing
 
-*From “READY — Command:” to a Linux workstation serving its own website.*
-
 ![Super68K Rev2 motherboard render](Docs/Images/motherboard-render.png)
 
 Super68K Rev2 is my personal homebrew computer project built around the Motorola MC68000. The goal is to create a complete 16-bit computer, from the motherboard and custom chipset to firmware, expansion cards and operating systems.
