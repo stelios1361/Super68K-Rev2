@@ -27,6 +27,8 @@ Super68K Rev2 is my personal homebrew computer project built around the Motorola
 
 ![Completed motherboard PCB routing](Docs/Images/motherboard_full_routed.png)
 
+*Completed motherboard PCB routing — 24 December 2026.*
+
 [View schematics, PCB layers and 3D renders](Docs/PCB_Review).
 
 ## What's working
