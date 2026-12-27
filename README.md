@@ -6,7 +6,7 @@
 
 Super68K Rev2 is a complete 16-bit homebrew computer designed around the Motorola MC68000. I am designing the whole system: the motherboard, the custom chipset, the firmware, the expansion cards and the software that runs on it.
 
-**Current status:** The motherboard design was completed and reviewed on 27 December 2026. PCB fabrication is next. Until the board is built, the software runs in a custom emulator, and the video experiments run on real FPGA hardware.
+**Current status:** The motherboard design was completed and reviewed on 27 December 2026. PCB fabrication is next. Until the board is built, the software runs in a custom emulator.
 
 ## Documentation
 
@@ -53,11 +53,10 @@ The emulated Super68K can even serve its own website. Mission Control shows live
 
 *Mission Control, served by the emulated machine.*
 
-## Chipset and FPGA work
+## Chipset and graphics
 
 - HYPERION and KRONOS are written in Verilog and tested in simulation, including bus timing with the delays of the final PCB layout.
-- An 80 × 30 VGA text terminal runs on real FPGA hardware, connected to the emulator over a serial link.
-- Experimental FPGA graphics demos are the first step towards a dedicated graphics card.
+- S68K-GFX, a 2D graphics card with its own video memory, works in the emulator, where Linux uses it as its text console. The real card is still to be built.
 
 ## Roadmap
 
