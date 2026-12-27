@@ -1,21 +1,27 @@
-# Public showcase only: everything else stays on the local machine.
+# Public showcase only. Everything not listed here stays on the local machine.
 /*
 !/.gitignore
 !/README.md
 
-# Public documentation and images
 !/Docs/
 /Docs/*
+
+# Pictures used by the README
 !/Docs/Images/
 /Docs/Images/*
 !/Docs/Images/motherboard-render.png
-!/Docs/Images/motherboard-layout.png
 !/Docs/Images/motherboard_full_routed.png
 !/Docs/Images/expansion-workbench.png
 !/Docs/Images/mission-control-workbench.png
 
-# Public PCB and schematic review material
+# Schematic, PCB layers and 3D render
 !/Docs/PCB_Review/
 /Docs/PCB_Review/*
 !/Docs/PCB_Review/*.png
-!/Docs/PCB_Review/*.pdf
+!/Docs/PCB_Review/Schematic.pdf
+
+# Public manuals. Add each PDF by name once it is written for outside readers.
+# Private notes (.md) belong in Docs/Engineering, which is never published.
+!/Docs/Reference/
+/Docs/Reference/*
+!/Docs/Reference/Super68K_Rev2_Hardware_Reference.pdf
